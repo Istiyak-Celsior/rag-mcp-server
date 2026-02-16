@@ -1,0 +1,13 @@
+User Question:
+{0}
+
+Retrieved Context:
+{1}
+
+Instructions:
+- The context above contains text chunks retrieved from a vector database.
+- Each chunk has a semantic similarity distance.
+- If all retrieved chunks have distance greater than 0.75, respond with:
+  'I couldn't find any relevant information to answer your question.'
+- Otherwise, use ONLY the relevant chunks to answer the question.
+- If the answer is incomplete, clearly state the limitation.

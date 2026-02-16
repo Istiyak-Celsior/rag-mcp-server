@@ -1,0 +1,412 @@
+[
+    {
+        "id": "##basic_profile",
+        "question": "",
+        "type": "Basic Profile",
+        "required": true,
+        "allow_override": true,
+        "is_answered": false
+    },
+    {
+        "id": "full_name",
+        "question": "What is your full name?",
+        "type": "text",
+        "required": true,
+        "allow_override": true,
+        "is_answered": false
+    },
+    {
+        "id": "gender",
+        "question": "What is your gender?",
+        "type": "single_choice",
+        "required": true,
+        "is_answered": false,
+        "options": [
+            "Male",
+            "Female",
+            "Other",
+            "Prefer not to say"
+        ]
+    },
+    {
+        "id": "age_group",
+        "question": "What is your age group?",
+        "type": "single_choice",
+        "is_answered": false,
+        "required": true,
+        "options": [
+            "Under 18",
+            "18–25",
+            "26–35",
+            "36–45",
+            "46–60",
+            "Above 60"
+        ]
+    },
+    {
+        "id": "height_range",
+        "question": "What is your height range?",
+        "type": "single_choice",
+        "is_answered": false,
+        "required": true,
+        "options": [
+            "Below 150 cm",
+            "150–160 cm",
+            "161–170 cm",
+            "171–180 cm",
+            "Above 180 cm"
+        ]
+    },
+    {
+        "id": "weight_range",
+        "question": "What is your weight range?",
+        "type": "single_choice",
+        "is_answered": false,
+        "required": true,
+        "options": [
+            "Under 50 kg",
+            "50–65 kg",
+            "66–80 kg",
+            "81–95 kg",
+            "Above 95 kg"
+        ]
+    },
+    {
+        "id": "##lifestyle",
+        "question": "",
+        "type": "Lifestyle",
+        "required": true,
+        "allow_override": true,
+        "is_answered": false
+    },
+    {
+        "id": "sedentary_lifestyle",
+        "question": "Do you have a sedentary lifestyle with long sitting hours?",
+        "type": "yes_no",
+        "is_answered": false,
+        "required": true
+    },
+    {
+        "id": "night_shift",
+        "question": "Do you work night shifts or rotating shifts?",
+        "type": "yes_no",
+        "is_answered": false,
+        "required": true
+    },
+    {
+        "id": "screen_time",
+        "question": "Do you spend more than 6 hours daily on screens?",
+        "type": "yes_no",
+        "is_answered": false,
+        "required": true
+    },
+    {
+        "id": "##medical_history",
+        "question": "",
+        "type": "Medical History",
+        "required": true,
+        "allow_override": true,
+        "is_answered": false
+    },
+    {
+        "id": "has_medical_condition",
+        "question": "Do you have any diagnosed medical condition?",
+        "type": "yes_no",
+        "is_answered": false,
+        "required": true
+    },
+    {
+        "id": "diabetes",
+        "question": "Have you been diagnosed with diabetes?",
+        "type": "yes_no",
+        "is_answered": false,
+        "required": true
+    },
+    {
+        "id": "high_blood_pressure",
+        "question": "Have you been diagnosed with high blood pressure?",
+        "type": "yes_no",
+        "is_answered": false,
+        "required": true
+    },
+    {
+        "id": "heart_disease",
+        "question": "Have you been diagnosed with heart disease?",
+        "type": "yes_no",
+        "is_answered": false,
+        "required": true
+    },
+    {
+        "id": "thyroid",
+        "question": "Do you have thyroid-related issues?",
+        "type": "yes_no",
+        "is_answered": false,
+        "required": true
+    },
+    {
+        "id": "asthma",
+        "question": "Do you have asthma or breathing problems?",
+        "type": "yes_no",
+        "is_answered": false,
+        "required": true
+    },
+    {
+        "id": "allergies",
+        "question": "Do you have any known allergies?",
+        "type": "yes_no",
+        "is_answered": false,
+        "required": true
+    },
+    {
+        "id": "##current_symptoms",
+        "question": "",
+        "type": "Current Physical Symptoms",
+        "required": true,
+        "allow_override": true,
+        "is_answered": false
+    },
+    {
+        "id": "headaches",
+        "question": "Do you experience frequent headaches?",
+        "is_answered": false,
+        "type": "yes_no"
+    },
+    {
+        "id": "fatigue",
+        "question": "Do you often feel fatigued or low on energy?",
+        "is_answered": false,
+        "type": "yes_no"
+    },
+    {
+        "id": "chest_pain",
+        "question": "Do you experience chest pain or discomfort?",
+        "is_answered": false,
+        "type": "yes_no"
+    },
+    {
+        "id": "body_pain",
+        "question": "Do you have frequent body or joint pain?",
+        "is_answered": false,
+        "type": "yes_no"
+    },
+    {
+        "id": "digestive_issues",
+        "question": "Do you experience digestive issues such as gas or acidity?",
+        "is_answered": false,
+        "type": "yes_no"
+    },
+    {
+        "id": "low_immunity",
+        "question": "Do you fall sick frequently or feel low immunity?",
+        "is_answered": false,
+        "type": "yes_no"
+    },
+    {
+        "id": "##mental_sleep",
+        "question": "",
+        "type": "Mental Health & Sleep",
+        "required": true,
+        "allow_override": true,
+        "is_answered": false
+    },
+    {
+        "id": "stress",
+        "question": "Do you feel stressed most days?",
+        "is_answered": false,
+        "type": "yes_no"
+    },
+    {
+        "id": "anxiety",
+        "question": "Do you experience anxiety or restlessness?",
+        "is_answered": false,
+        "type": "yes_no"
+    },
+    {
+        "id": "low_mood",
+        "question": "Do you feel low or depressed frequently?",
+        "is_answered": false,
+        "type": "yes_no"
+    },
+    {
+        "id": "sleep_less_than_6",
+        "question": "Do you sleep less than 6 hours per night?",
+        "is_answered": false,
+        "type": "yes_no"
+    },
+    {
+        "id": "tired_after_sleep",
+        "question": "Do you wake up tired even after sleeping?",
+        "is_answered": false,
+        "type": "yes_no"
+    },
+    {
+        "id": "##diet",
+        "question": "",
+        "type": "Diet & Hydration",
+        "required": true,
+        "allow_override": true,
+        "is_answered": false
+    },
+    {
+        "id": "vegetarian",
+        "question": "Do you follow a vegetarian diet?",
+        "is_answered": false,
+        "type": "yes_no"
+    },
+    {
+        "id": "junk_food",
+        "question": "Do you eat junk or fast food more than 3 times a week?",
+        "is_answered": false,
+        "type": "yes_no"
+    },
+    {
+        "id": "water_intake",
+        "question": "Do you drink at least 2–3 liters of water daily?",
+        "is_answered": false,
+        "type": "yes_no"
+    },
+    {
+        "id": "skip_breakfast",
+        "question": "Do you skip breakfast frequently?",
+        "is_answered": false,
+        "type": "yes_no"
+    },
+    {
+        "id": "fruits_veggies",
+        "question": "Do you eat fruits and vegetables daily?",
+        "is_answered": false,
+        "type": "yes_no"
+    },
+    {
+        "id": "##physical_activity",
+        "question": "",
+        "type": "Physical Activity",
+        "required": true,
+        "allow_override": true,
+        "is_answered": false
+    },
+    {
+        "id": "exercise_regularly",
+        "question": "Do you exercise at least 3 times a week?",
+        "is_answered": false,
+        "type": "yes_no"
+    },
+    {
+        "id": "exercise_type",
+        "question": "What type of physical activity do you engage in?",
+        "type": "multi_choice",
+        "is_answered": false,
+        "options": [
+            "Walking",
+            "Gym",
+            "Yoga",
+            "Sports",
+            "None"
+        ]
+    },
+    {
+        "id": "breathlessness",
+        "question": "Do you feel breathless during mild activity?",
+        "is_answered": false,
+        "type": "yes_no"
+    },
+    {
+        "id": "##habits",
+        "question": "",
+        "type": "Habits & Addictions",
+        "required": true,
+        "allow_override": true,
+        "is_answered": false
+    },
+    {
+        "id": "smoking",
+        "question": "Do you smoke?",
+        "is_answered": false,
+        "type": "yes_no"
+    },
+    {
+        "id": "alcohol",
+        "question": "Do you consume alcohol?",
+        "is_answered": false,
+        "type": "yes_no"
+    },
+    {
+        "id": "sugary_drinks",
+        "question": "Do you consume sugary drinks frequently?",
+        "is_answered": false,
+        "type": "yes_no"
+    },
+    {
+        "id": "caffeine",
+        "question": "Do you consume tea or coffee more than 3 times a day?",
+        "is_answered": false,
+        "type": "yes_no"
+    },
+    {
+        "id": "##women_specific",
+        "question": "",
+        "type": "Women Specific",
+        "required": true,
+        "allow_override": true,
+        "is_answered": false
+    },
+    {
+        "id": "irregular_periods",
+        "question": "Do you have irregular menstrual cycles?",
+        "is_answered": false,
+        "type": "yes_no"
+    },
+    {
+        "id": "menstrual_pain",
+        "question": "Do you experience severe menstrual pain?",
+        "is_answered": false,
+        "type": "yes_no"
+    },
+    {
+        "id": "pcos",
+        "question": "Have you been diagnosed with PCOS or PCOD?",
+        "is_answered": false,
+        "type": "yes_no"
+    },
+    {
+        "id": "##goals",
+        "question": "",
+        "type": "Goals & Consent",
+        "required": true,
+        "allow_override": true,
+        "is_answered": false
+    },
+    {
+        "id": "health_goal",
+        "question": "What is your primary health goal?",
+        "type": "single_choice",
+        "is_answered": false,
+        "options": [
+            "Weight loss",
+            "Weight gain",
+            "Better energy",
+            "Stress reduction",
+            "Better sleep",
+            "General wellness"
+        ]
+    },
+    {
+        "id": "open_to_suggestions",
+        "question": "Are you open to lifestyle and diet suggestions?",
+        "is_answered": false,
+        "type": "yes_no"
+    },
+    {
+        "id": "under_medical_treatment",
+        "question": "Are you currently under medical treatment?",
+        "is_answered": false,
+        "type": "yes_no"
+    },
+    {
+        "id": "consent",
+        "question": "Do you agree that this app provides guidance and not medical diagnosis?",
+        "type": "yes_no",
+        "is_answered": false,
+        "required": true
+    }
+]

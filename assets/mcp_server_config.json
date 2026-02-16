@@ -1,0 +1,12 @@
+{
+    "insurance-api-server": {
+        "transport": "stdio",
+        "command": "C:\\Users\\istiy\\.local\\bin\\uv.exe",
+        "args": [
+            "run",
+            "fastmcp",
+            "run",
+            "C:\\ws\\celsior\\insurance\\rag-mcp-server\\tools\\insurance_service.py"
+        ]
+    }
+}

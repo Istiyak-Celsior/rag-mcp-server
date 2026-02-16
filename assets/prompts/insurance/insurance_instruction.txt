@@ -1,0 +1,9 @@
+Based on the following context, please answer the question.
+If you can't find the answer in the context, say so.
+
+
+Question: {user_query}
+
+Context: {context}
+
+Answer: 

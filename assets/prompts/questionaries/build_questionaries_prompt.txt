@@ -1,0 +1,8 @@
+Pending Question:
+{question_text}
+
+User replied:
+"{user_input}"
+
+If the reply is invalid, politely ask the SAME question again.
+If the reply is valid, acknowledge briefly but DO NOT ask the next question.

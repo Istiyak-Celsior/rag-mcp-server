@@ -1,0 +1,18 @@
+server:
+  embedding_folder: "C:\\ws\\celsior\\insurance\\embedding_model\\all-MiniLM-L6-v2"
+  data: "data\\assets"
+  chunk_size: 1000
+  overlap: 200
+
+database:
+  url: mongodb://localhost:27017
+  name: news_db
+
+llm:
+  provider: groq
+  model: llama-3.3-70b-versatile
+  temperature: 0.2
+
+
+# NEWS_FOLDER_PATH="C:\\ws\\celsior\\insurance\\rag_chat\\news"
+# EMBEDDING_MODEL_PATH="C:\\ws\\celsior\\insurance\\embedding_model\\all-MiniLM-L6-v2"
